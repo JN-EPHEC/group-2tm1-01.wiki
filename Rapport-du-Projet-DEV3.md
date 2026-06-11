@@ -31,7 +31,29 @@ PROJET_DEV3_KINE/
 ```
 
 ## 3. Explication des designs patterns utilisé
-Singleton (db)
+L'architecture de notre application a été pensée pour être évolutive et facile à maintenir. Pour cela, nous avons implémenté deux Design Patterns majeurs. 
+
+**A. Le pattern MVC (Model-View-Controller)**
+
+**Où l'avons-nous implémenté ?**
+Il s'agit de l'architecture globale qui sépare notre projet en trois couches distinctes :
+
+**Le Modèle (Model)** : Représenté par la structure de notre base de données Supabase, les types TypeScript associés (dossier `server/src/types/`) et la logique d'accès aux données (dossier `server/src/services/`).
+
+**La Vue (View)** : L'intégralité de notre frontend développé en React/Vite (dossier `client/`). Cette couche gère exclusivement le rendu de l'interface utilisateur.
+
+**Le Contrôleur (Controller)** : L'API Express.js qui fait le pont entre la vue et le modèle (dossiers `server/src/controllers/` et `server/src/routes/`). Le contrôleur intercepte les requêtes de la vue (ex: requête POST pour créer une commande), sollicite le modèle pour traiter la donnée, puis renvoie le résultat à la vue.
+
+L'objectif principal était la Séparation des Responsabilités. En isolant l'affichage (Vue) de la logique métier (Modèle/Contrôleur), nous avons pu segmenter le travail au sein du groupe (une partie de l'équipe sur le React, l'autre sur l'API) sans créer de dépendances bloquantes.
+
+**B. Le pattern Singleton**
+
+* **Où l'avons-nous implémenté ?**
+  Nous l'avons utilisé spécifiquement pour la gestion de la connexion à notre base de données Supabase au sein du backend (fichier `server/src/config/supabase.ts`). Dans ce fichier, nous créons et exportons une **instance unique** du client Supabase (`export const supabase = createClient(...)`).
+
+* **Pourquoi ce choix technique ?**
+  Sans ce pattern, chaque service (gestion des produits, gestion des commandes, etc.) qui aurait besoin de lire ou d'écrire en base de données risquerait de créer sa propre connexion indépendante vers Supabase. En garantissant qu'une seule instance globale (le Singleton) soit partagée à travers toute l'application, nous évitons la surcharge mémoire, nous limitons le nombre de connexions simultanées à l'API distante, et nous centralisons la configuration (gestion des clés secrètes) en un point unique.
+
 
 ## 4. Capture d'écran du rapport de test Coverage
 
