@@ -26,9 +26,9 @@ Kinésithérapeute indépendante.
 ### Niveau informatique
 Faible à intermédiaire.
 L’interface devra :
-*      être intuitive ;
-* 	réduire le nombre d’actions nécessaires ;
-* 	limiter les erreurs utilisateur.
+* être intuitive ;
+* réduire le nombre d’actions nécessaires ;
+* limiter les erreurs utilisateur.
 ### Besoins principaux
 * 	Centraliser les données comptables ;
 * 	Visualiser rapidement les revenus ;
