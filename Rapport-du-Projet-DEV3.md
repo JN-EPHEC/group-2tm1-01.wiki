@@ -31,7 +31,7 @@ PROJET_DEV3_KINE/
 ```
 
 ## 3. Explication des designs patterns utilisé
-
+Singleton (db)
 
 ## 4. Capture d'écran du rapport de test Coverage
 
