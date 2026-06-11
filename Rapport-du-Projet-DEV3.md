@@ -44,7 +44,7 @@ Il s'agit de l'architecture globale qui sépare notre projet en trois couches di
 
 **Le Contrôleur (Controller)** : L'API Express.js qui fait le pont entre la vue et le modèle (dossiers `server/src/controllers/` et `server/src/routes/`). Le contrôleur intercepte les requêtes de la vue (ex: requête POST pour créer une commande), sollicite le modèle pour traiter la donnée, puis renvoie le résultat à la vue.
 
-L'objectif principal était la Séparation des Responsabilités. En isolant l'affichage (Vue) de la logique métier (Modèle/Contrôleur), nous avons pu segmenter le travail au sein du groupe (une partie de l'équipe sur le React, l'autre sur l'API) sans créer de dépendances bloquantes.
+**L'objectif principal** était la Séparation des Responsabilités. En isolant l'affichage (Vue) de la logique métier (Modèle/Contrôleur), nous avons pu segmenter le travail au sein du groupe (une partie de l'équipe sur le React, l'autre sur l'API) sans créer de dépendances bloquantes.
 
 **B. Le pattern Singleton**
 
