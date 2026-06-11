@@ -32,5 +32,7 @@ PROJET_DEV3_KINE/
 
 ## 4. Capture d'écran du rapport de test Coverage
 
+Voici le rapport de test Coverage par rapport à Order service
+
 <img width="1500" height="460" alt="image" src="https://github.com/user-attachments/assets/8dc1b9f7-d5e2-460f-b462-94cba09633d8" />
  
