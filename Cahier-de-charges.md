@@ -1,5 +1,5 @@
 
-# Cahier des charges – Application de comptabilité locale pour kinésithérapeute :
+# Cahier des charges – Application de comptabilité pour kinésithérapeute :
 ## 1. Présentation du projet
 ### Nom du projet
 Kiné-Web
