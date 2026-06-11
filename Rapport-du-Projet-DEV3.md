@@ -28,10 +28,9 @@ PROJET_DEV3_KINE/
 │   ├── src/                  ───► Code source TypeScript de l'API (Routes, Middlewares, Contrôleurs)
 ├── vps                       ───► [INFRASTRUCTURE] Fichiers de configuration pour le serveur distant
 └── README.md                 ───► Documentation d'accueil et d'installation du projet
-
+```
 
 ## 4. Capture d'écran du rapport de test Coverage
 
-<img width="1911" height="242" alt="image" src="https://github.com/user-attachments/assets/7be4bf37-78ae-4d02-b4b1-76b9a02dbbf6" />
-
+<img width="1500" height="460" alt="image" src="https://github.com/user-attachments/assets/8dc1b9f7-d5e2-460f-b462-94cba09633d8" />
  
