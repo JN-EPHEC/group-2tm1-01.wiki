@@ -30,6 +30,9 @@ PROJET_DEV3_KINE/
 └── README.md                 ───► Documentation d'accueil et d'installation du projet
 ```
 
+## 3. Explication des designs patterns utilisé
+
+
 ## 4. Capture d'écran du rapport de test Coverage
 
 Voici le rapport de test Coverage par rapport à Order service
