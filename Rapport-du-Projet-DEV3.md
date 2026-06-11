@@ -24,18 +24,7 @@ PROJET_DEV3_KINE/
 ├── client/                   ───► [FRONTEND REACT] Dossier source de l'interface utilisateur
 │   ├── public/               ───► Contient les assets statiques publics (images, favicons, logos)
 │   ├── src/                  ───► Composants sources React / TypeScript (.tsx, .ts)
-│   ├── dist/                 ───► [GÉNÉRÉ PAR BUILD] Fichiers compilés HTML/JS/CSS finaux envoyés au VPS
-│   ├── node_modules/         ───► [IGNORÉ] Dépendances locales du Frontend (exclues de Git)
-│   ├── .env.development      ───► Variables d'environnement locales pour le développement Front
-│   └── package.json          ───► Déclare les scripts de build (npm run build) et les dépendances Front
 ├── server/                   ───► [BACKEND API] Dossier source de la logique métier
 │   ├── src/                  ───► Code source TypeScript de l'API (Routes, Middlewares, Contrôleurs)
-│   ├── dist/                 ───► [GÉNÉRÉ PAR COMPILATION] Fichiers JavaScript compilés exécutés par l'API
-│   ├── node_modules/         ───► [IGNORÉ] Dépendances locales du Backend (exclues de Git)
-│   ├── .env                  ───► [IGNORÉ/SÉCURISÉ] Contient les secrets d'API et clés de la DB
-│   └── package.json          ───► Scripts de démarrage de l'API et dépendances Backend
-├── vps/                      ───► [INFRASTRUCTURE] Fichiers de configuration pour le serveur distant
-│   ├── docker-compose.yml    ───► Orchestre et configure les conteneurs du serveur (API + MariaDB)
-│   └── nginx/                ───► Configuration du Reverse Proxy Nginx pour l'aiguillage des requêtes
-├── .gitignore                ───► Spécifie les fichiers à exclure du dépôt (dist, node_modules, .env)
+├── vps                       ───► [INFRASTRUCTURE] Fichiers de configuration pour le serveur distant
 └── README.md                 ───► Documentation d'accueil et d'installation du projet
